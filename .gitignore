@@ -1,0 +1,20 @@
+# Compilation
+out/
+bin/
+*.class
+sources.txt
+
+# IDE
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+.vscode/
+
+# Divers
+*.tmp
+*.swp
+*.bak
+*.jar
+*.zip
